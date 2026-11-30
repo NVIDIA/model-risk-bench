@@ -12,34 +12,24 @@ The risk taxonomy provides a shared vocabulary for how risks arise in AI systems
 ### Evaluations
 Maps evaluations to the risk taxonomy and will be updated regularly with open-source benchmarks and community contributions.
 
-### Mitigations
-Controls, organized by system layer (model, runtime, harness, and application).
-
-## Endorsers and Contributors
-The following organizations endorse and/or contribute to the risk taxonomy:
-
+## Contributors
+The following organizations have contributed evaluations and post-training data for Model Risk Bench:
 - Afterquery
 - AI21
 - Alice
 - Applied Compute
 - Artificial Analysis
 - Cisco
-- Cohesity
-- CrowdStrike
 - Fleet AI
 - Goodfire
 - Gray Swan
-- Handshake
-- Hidden Layer
 - Hirundo
 - HuggingFace
 - Inflection
 - Mercor
 - Microsoft
 - MITRE
-- NAVER Corporation
 - Nous Research
-- NVIDIA
 - Prime Intellect
 - Reflection
 - Scale AI
