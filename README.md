@@ -37,17 +37,20 @@ The following organizations endorse and/or contribute to the risk taxonomy:
 - Mercor
 - Microsoft
 - MITRE
+- NAVER Corporation
 - Nous Research
 - NVIDIA
 - Prime Intellect
 - Reflection
-- Scale
+- Scale AI
 - Straiker
 
 ## Contributing
 We encourage developers, security practitioners, researchers, and others working in this space to contribute evaluations that can help strengthen this shared body of work. Open a propose-evaluation issue with the risk type it addresses, the task and language it covers, its scoring method, and its known limitations. Mapping gaps and new risk types are equally welcome.
 
 See [CONTRIBUTING.md](https://github.com/NVIDIA/model-risk-bench/blob/main/CONTRIBUTING) for what a proposal needs to include and how pull requests are reviewed.
+
+Mercor has aligned its index with the taxonomy and has started tracking evaluation results [here](https://www.mercor.com/research/safety-index).
 
 Cisco has released models and security tools that support risk evaluation and mitigation, including [SecureBERT 2.0](https://github.com/cisco-ai-defense/securebert2), [DefenseClaw](https://github.com/cisco-ai-defense/defenseclaw), the [Model Provenance Kit](https://github.com/cisco-ai-defense/model-provenance-kit), and the [Adversarial Hubness Detector](https://github.com/cisco-ai-defense/adversarial-hubness-detector).
 
