@@ -3,7 +3,7 @@ Open-weight models give enterprises greater control to inspect, evaluate, modify
 
 This joint repository offers resources to help enterprises deploy open-weight models safely, securely, and responsibly. The repository is organized as follows.
 
-### Papers
+### Paper
 Guidance paper to support risk management and governance of open-weight model deployments:https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/tree/main/Papers 
 
 ### Taxonomy
@@ -45,29 +45,29 @@ Mercor has aligned its index with the taxonomy and has started tracking evaluati
 Cisco has released models and security tools that support risk evaluation and mitigation, including [SecureBERT 2.0](https://github.com/cisco-ai-defense/securebert2), [DefenseClaw](https://github.com/cisco-ai-defense/defenseclaw), the [Model Provenance Kit](https://github.com/cisco-ai-defense/model-provenance-kit), and the [Adversarial Hubness Detector](https://github.com/cisco-ai-defense/adversarial-hubness-detector).
 
 ## Maintainership
-This repository sits in the NVIDIA org and is co-maintained by NVIDIA and Microsoft. Changes to the papers, taxonomy, evaluations, and mitigations require approval from a maintainer at each organization before merge. [CODEOWNERS](.github/CODEOWNERS) records the intended maintainer teams; until those teams and branch protection are in place, reviewers check for both approvals before merging. Everything else follows ordinary single-approval review.
+This repository sits in the NVIDIA org and is maintained by NVIDIA. Changes to the papers, taxonomy, evaluations, and mitigations require approval from a maintainer at each organization before merge. [CODEOWNERS](.github/CODEOWNERS) records the intended maintainer teams; until those teams and branch protection are in place, reviewers check for both approvals before merging. Everything else follows ordinary single-approval review.
 
 [GOVERNANCE.md](GOVERNANCE.md) sets out the approval rules in full, how a paper revision is published, and how a third-party contributor becomes a maintainer.
 
-## Citing this work
+## Citing Our Work
 
-Microsoft and NVIDIA. *Risk Management for Open-Weight Models in Enterprise.* Edited by Andrew Berkley, April Chen, Michael Boone, Eileen Long, and Arun Rao. Version 1.0, October 2026. https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance
+NVIDIA. *Model Risk Bench.* Edited by Michael Boone, Eileen Long, and Arun Rao. Version 1.0, November 2026. https://github.com/NVIDIA/model-risk-bench
 
-The paper: [Risk Management Guidance.pdf](Papers/Risk%20Management%20Guidance.pdf) · revision history: [Papers/CHANGELOG.md](Papers/CHANGELOG.md) · further citation formats: [CITATION.md](CITATION.md)
+The paper: [Model-Risk-Bench-Evaluations&Post-Training.pdf](Evaluations/Model-Risk-Bench-Evaluations&Post-Trainingv0.pdf) · revision history: [Papers/CHANGELOG.md](Papers/CHANGELOG.md) · further citation formats: [CITATION.md](CITATION.md)
 
 <details>
 <summary>BibTeX</summary>
 
 ```bibtex
-@techreport{msft_nvidia_2026_openweight,
-  author = {{Microsoft} and {NVIDIA}},
-  editor = {Berkley, Andrew and Chen, April and Boone, Michael and Long, Eileen and Rao, Arun},
-  title = {Risk Management for Open-Weight Models in Enterprise},
+@techreport{nvidia_2026_model-risk-bench,
+  author = {{NVIDIA}},
+  editor = {Boone, Michael and Long, Eileen and Rao, Arun},
+  title = {Model Risk Bench},
   institution = {Microsoft and NVIDIA},
   year = {2026},
-  month = oct,
+  month = nov,
   version = {1.0},
-  url = {https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance}
+  url = {https://github.com/NVIDIA/model-risk-bench}
 }
 ```
 
