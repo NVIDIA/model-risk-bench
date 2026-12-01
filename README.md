@@ -25,7 +25,7 @@ The following organizations have contributed evaluations and post-training data 
 - Gray Swan
 - Hirundo
 - HuggingFace
-- Inflection
+- Inflection AI
 - Mercor
 - Microsoft
 - MITRE
