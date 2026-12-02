@@ -1,16 +1,8 @@
-## Risk Management for Open-Weight Models
-Open-weight models give enterprises greater control to inspect, evaluate, modify, and operate models in their own environments. This flexibility also changes how models are evaluated, where safeguards are applied, and who maintains them over time. 
-
-This joint repository offers resources to help enterprises deploy open-weight models safely, securely, and responsibly. The repository is organized as follows.
-
-### Paper
-Guidance paper to support risk management and governance of open-weight model deployments:https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/tree/main/Papers 
-
-### Taxonomy
-The risk taxonomy provides a shared vocabulary for how risks arise in AI systems, grouping risk types (L2) under broader risk categories (L1) to support effective management. It will be updated regularly as new risks emerge.
+## Model Risk Bench
+A suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. 
 
 ### Evaluations
-Maps evaluations to the risk taxonomy and will be updated regularly with open-source benchmarks and community contributions.
+Maps evaluation and post-training mitigations to the risk taxonomy and will be updated regularly with community contributions.
 
 ## Contributors
 The following organizations have contributed evaluations and post-training data for Model Risk Bench:
