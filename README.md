@@ -40,13 +40,13 @@ Cisco has released models and security tools that support risk evaluation and mi
 ## Maintainership
 This repository sits in the NVIDIA org and is co-maintained by NVIDIA and Microsoft. Changes to the papers, taxonomy, evaluations, and mitigations require approval from a maintainer at each organization before merge. [CODEOWNERS](.github/CODEOWNERS) records the intended maintainer teams; until those teams and branch protection are in place, reviewers check for both approvals before merging. Everything else follows ordinary single-approval review.
 
-[GOVERNANCE.md](GOVERNANCE.md) sets out the approval rules in full, how a paper revision is published, and how a third-party contributor becomes a maintainer.
+[GOVERNANCE.md](https://github.com/NVIDIA/OpenEnterpriseRiskManagementGuidance/blob/main/GOVERNANCE.md) in the joint guidance repository sets out the approval rules in full, how a paper revision is published, and how a third-party contributor becomes a maintainer.
 
 ## Citing this work
 
 NVIDIA. *Model Risk Bench.* Edited by Michael Boone, Eileen Long, and Arun Rao. Version 1.0, November 2026. https://github.com/NVIDIA/model-risk-bench
 
-The paper: [Model-Risk-Bench-Evaluations&Post-Training.pdf](Evaluations/Model-Risk-Bench-Evaluations&Post-Trainingv0.pdf) · revision history: [Papers/CHANGELOG.md](Papers/CHANGELOG.md) · further citation formats: [CITATION.md](CITATION.md)
+The paper: [Model-Risk-Bench-Evaluations&Post-Training.pdf](Evaluations/Model-Risk-Bench-Evaluations%26Post-Trainingv0.pdf)
 
 <details>
 <summary>BibTeX</summary>
