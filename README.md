@@ -5,6 +5,8 @@ A suite that builds on joint risk-management and evaluation work with Microsoft 
 ### Evaluations
 Maps evaluation and post-training mitigations to the risk taxonomy and will be updated regularly with community contributions.
 
+Read the [risk and evaluation index](Evaluations/README.md) on GitHub. It includes risk descriptions and links to evaluation methods.
+
 ## Contributors
 The following organizations have contributed evaluations and post-training data for Model Risk Bench:
 - Afterquery
@@ -46,7 +48,7 @@ This repository sits in the NVIDIA org and is co-maintained by NVIDIA and Micros
 
 NVIDIA. *Model Risk Bench.* Edited by Michael Boone, Eileen Long, and Arun Rao. Version 1.0, November 2026. https://github.com/NVIDIA/model-risk-bench
 
-The paper: [Model-Risk-Bench-Evaluations&Post-Training.pdf](Evaluations/Model-Risk-Bench-Evaluations&Post-Trainingv0.pdf) · revision history: [Papers/CHANGELOG.md](Papers/CHANGELOG.md) · further citation formats: [CITATION.md](CITATION.md)
+The evaluation index: [Markdown](Evaluations/README.md) · [PDF](Evaluations/Model-Risk-Bench-Evaluations&Post-Trainingv0.pdf) · revision history: [Papers/CHANGELOG.md](Papers/CHANGELOG.md) · further citation formats: [CITATION.md](CITATION.md)
 
 <details>
 <summary>BibTeX</summary>
