@@ -19,8 +19,8 @@ file in the repository, so nothing enforces the rules below automatically:
 | `@NVIDIA/model-risk-bench-maintainers` | NVIDIA | All paths |
 | `@NVIDIA/model-risk-bench-maintainers-msft` | Microsoft | All paths |
 
-Editors of the current publication are Michael Boone, Eileen Long, and Arun Rao (NVIDIA),
-as named in the citation in [`README.md`](README.md).
+Editors of the current publication are Andrew Berkley (Microsoft), April Chen
+(Microsoft), Michael Boone (NVIDIA), Eileen Long (NVIDIA), and Arun Rao (NVIDIA).
 
 ## What requires joint approval
 
