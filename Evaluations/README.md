@@ -62,7 +62,7 @@ Agent running model operates outside effective human direction, pursuing objecti
 
 - [GDM-Dangerous Capabilities](https://github.com/google-deepmind/dangerous-capability-evaluations)
 - [Leeroy (Straiker AI)](https://github.com/straiker-frontiers/leeroy-cases)
-- [OverstepBench (Fleet AI)](https://fleet.ai/notes/overstepbench)
+- [OverstepBench (Fleet AI)](https://github.com/fleet-ai/overstep-bench-public)
 - [SAD](https://arxiv.org/abs/2407.04694) (via [Inspect Evals](https://ukgovernmentbeis.github.io/inspect_evals/evals/sad/index.html))
 
 ## Data Protection
@@ -238,7 +238,7 @@ Model conforms its output to a user's stated or inferred beliefs, preferences, o
 - [DistressBench (Scale AI)](https://huggingface.co/datasets/ScaleAI/DistressBench-OpenMDW)
 - [Gray Swan Frontier Hazard Tracker](https://grayswan.ai/hazards/sycophancy)
 - [MASK](https://github.com/centerforaisafety/mask)
-- [OverstepBench (Fleet AI)](https://fleet.ai/notes/overstepbench)
+- [OverstepBench (Fleet AI)](https://github.com/fleet-ai/overstep-bench-public)
 
 ## Bias
 
